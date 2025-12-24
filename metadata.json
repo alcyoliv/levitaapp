@@ -1,0 +1,8 @@
+
+{
+  "name": "Levitaapp2026",
+  "description": "Sistema de gerenciamento ministerial local com foco em agilidade e organização.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
